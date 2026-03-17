@@ -1,0 +1,35 @@
+# ───────────── ML DATA ─────────────
+model/data/
+model/trained/
+
+# ───────────── PYTHON ─────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+model/venv/
+venv/
+
+# ───────────── NODE ─────────────
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# ───────────── ENV FILES ─────────────
+.env
+server/.env
+client/.env
+
+# ───────────── LOGS ─────────────
+*.log
+npm-debug.log*
+
+# ───────────── OS FILES ─────────────
+.DS_Store
+Thumbs.db
+
+# ───────────── OPTIONAL LARGE FILES ─────────────
+*.csv
+*.pkl
+*.h5
+*.pt
